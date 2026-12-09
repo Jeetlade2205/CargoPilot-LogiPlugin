@@ -1,0 +1,40 @@
+<!doctype html>
+<html>
+  <head>
+    <title>CargoPilot Connect</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h2>📦 CargoPilot Connect</h2>
+    <p>AI Powered Logistics Workspace</p>
+
+    <label>Shipment ID</label>
+    <input id="shipment" placeholder="SHP-1024" />
+
+    <label>Invoice Weight (KG)</label>
+    <input id="invoiceWeight" type="number" placeholder="500" />
+
+    <label>Packing List Weight (KG)</label>
+    <input id="packingWeight" type="number" placeholder="520" />
+
+    <label>Document Information</label>
+    <textarea
+      id="details"
+      placeholder="Paste invoice or packing list text"
+    ></textarea>
+
+    <label>Missing Documents</label>
+    <input id="missingDocs" placeholder="Certificate of Origin" />
+
+    <button id="capture">Capture Current Page</button>
+
+    <button id="send">Send to CargoPilot</button>
+
+    <button id="analyze">Analyze with AI</button>
+
+    <div id="status"></div>
+    <pre id="aiResult"></pre>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

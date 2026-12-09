@@ -1,0 +1,66 @@
+body {
+  width: 340px;
+  padding: 18px;
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+}
+
+h2 {
+  color: #17365d;
+}
+
+label {
+  display: block;
+  margin-top: 12px;
+  font-weight: bold;
+}
+
+input,
+textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+  margin-top: 6px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+}
+
+textarea {
+  height: 80px;
+}
+
+button {
+  width: 100%;
+  padding: 11px;
+  margin-top: 12px;
+  background: #17365d;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #24558b;
+}
+
+#analyze {
+  background: #087b52;
+}
+
+#status {
+  margin-top: 12px;
+  color: #087b52;
+  font-weight: bold;
+}
+
+#aiResult {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-size: 12px;
+  background: white;
+  padding: 10px;
+  border-radius: 8px;
+  max-height: 300px;
+  overflow-y: auto;
+}
