@@ -1,5 +1,5 @@
 # CargoPilot-LogiPlugin
-<!-- CargoPilot
+CargoPilot
 One shipment, one shared workspace, with AI agents that act within
 limits.
 
@@ -379,4 +379,4 @@ Stop the other process using that port, or run the backend on another
 port:
 uvicorn app.main:app --reload --port 8001
 If you change the frontend or backend port, update the API URL and CORS
-configuration accordingly. -->
+configuration accordingly.
